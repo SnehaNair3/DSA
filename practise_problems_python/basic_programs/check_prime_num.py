@@ -21,3 +21,9 @@ print(isprime(n))
 
 
 # Using Sieve of Eratosthenes
+# This method creates a list of numbers
+# and marks multiples of each number as non-prime until the target number is reached.
+def is_prime(n):
+    if n < 2:
+        return False
+    
